@@ -54,3 +54,5 @@ Workflow زیر فایل‌های برنامه را از مخزن خصوصی د�
 <!-- deployment trigger: force first-run v8 guide and dynamic frame color -->
 
 <!-- deployment trigger: color actual site elements for guided tour -->
+
+<!-- fresh pages upload: colorful guide target elements -->
