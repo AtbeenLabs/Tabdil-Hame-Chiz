@@ -52,3 +52,5 @@ Workflow زیر فایل‌های برنامه را از مخزن خصوصی د�
 <!-- fresh deployment trigger: guide spotlight css var fix -->
 
 <!-- deployment trigger: force first-run v8 guide and dynamic frame color -->
+
+<!-- deployment trigger: color actual site elements for guided tour -->
