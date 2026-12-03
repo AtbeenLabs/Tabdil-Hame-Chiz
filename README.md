@@ -16,7 +16,7 @@ Workflow زیر فایل‌های برنامه را از مخزن خصوصی د�
 - Repository access: فقط `AtbeenLabs/Tabdil-Hame-Chiz-Source`
 - Permission: Contents = Read-only
 
-پس از افزودن secret، از Actions → Deploy download site and private app → Run workflow را اجرا کن.
+پس از افزودن secret، از Actions → Deploy download site and private app → Run workflow را اجرا کن. همچنین هر push به شاخهٔ `main` به‌صورت خودکار انتشار را اجرا می‌کند.
 
 صفحهٔ عمومی پس از فعال‌شدن Pages:
 `https://atbeenlabs.github.io/Tabdil-Hame-Chiz/`
