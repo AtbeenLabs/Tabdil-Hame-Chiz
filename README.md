@@ -58,3 +58,5 @@ Workflow زیر فایل‌های برنامه را از مخزن خصوصی د�
 <!-- fresh pages upload: colorful guide target elements -->
 
 <!-- deploy trigger: semantic colors and polished converter redesign -->
+
+<!-- deployment trigger: color party UI + compact tutorial with manual replay -->
