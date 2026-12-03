@@ -1,0 +1,60 @@
+name: Deploy download site and private app
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout public download page
+        uses: actions/checkout@v4
+
+      - name: Checkout private app source
+        uses: actions/checkout@v4
+        with:
+          repository: AtbeenLabs/Tabdil-Hame-Chiz-Source
+          ref: main
+          token: ${{ secrets.PRIVATE_SOURCE_TOKEN }}
+          path: private-source
+
+      - name: Assemble website
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p site/app
+          cp index.html site/index.html
+          cp private-source/index.html site/app/index.html
+          cp private-source/manifest.webmanifest site/app/manifest.webmanifest
+          cp private-source/sw.js site/app/sw.js
+          cp private-source/icon.png site/app/icon.png
+          cp private-source/COPYRIGHT.txt site/app/COPYRIGHT.txt
+          cp private-source/icon.png site/icon.png
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
