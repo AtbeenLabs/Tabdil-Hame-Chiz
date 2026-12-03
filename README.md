@@ -56,3 +56,5 @@ Workflow زیر فایل‌های برنامه را از مخزن خصوصی د�
 <!-- deployment trigger: color actual site elements for guided tour -->
 
 <!-- fresh pages upload: colorful guide target elements -->
+
+<!-- deploy trigger: semantic colors and polished converter redesign -->
