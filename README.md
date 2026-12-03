@@ -48,3 +48,5 @@ Workflow زیر فایل‌های برنامه را از مخزن خصوصی د�
 
 
 <!-- deployment trigger: dynamic guide spotlight colors -->
+
+<!-- fresh deployment trigger: guide spotlight css var fix -->
